@@ -8,6 +8,8 @@ By **Justin Scoville, PMP, PgMP**. Published by [Ondatrace](https://ondatrace.co
 
 > **Get practical AI tips for project managers.** Skills, agents and workflows I actually use to run projects with AI, sent to your inbox. [Join the free email list](https://ondatrace.kit.com/pmo-skills)
 
+**Find these useful?** [Star this repo](https://github.com/jsconu/pmo-skills) so you hear about new skills, and [follow me on GitHub](https://github.com/jsconu). I follow back. Want to help build them? [Become a collaborator](#become-a-collaborator).
+
 Agent skills for project managers, sponsors and PMO leaders: the checks I run on a meeting, a status report, a slipped date or a steering agenda before anything goes in front of a sponsor.
 
 AI assistants are quick to write a status report and quick to raise a risk. They are much worse at the part of the job that matters: telling a forecast from a commitment, a suggestion from a decision, and a slip that still has ten days of buffer from one that collides. These skills are small, plain-language methods that hold an assistant to that standard. Start by asking about a project in your assistant. The launch, date, impact and status checks can use authorized project records. A file or pasted excerpt also works.
@@ -215,6 +217,10 @@ The most useful thing you can send is a **case**: a fictional situation where a 
 Please never paste real project material, names or client details into an issue.
 
 **How the skills improve:** Each week, reported failures can be reproduced against the current skill and a plain assistant, tested for regressions, and proposed as a **draft pull request** for maintainer review. Nothing changes automatically for existing users. See the [continuous improvement process](./docs/CONTINUOUS_IMPROVEMENT.md).
+
+### Become a collaborator
+
+I'm looking for collaborators: project managers, PMO leaders and people building with AI agents who want to write, test and review these skills with me. Collaborators can open pull requests and help decide what gets added next. [Tell me a bit about yourself](https://github.com/jsconu/pmo-skills/issues/new?template=collaborator.yml) and I'll add you.
 
 ## License
 

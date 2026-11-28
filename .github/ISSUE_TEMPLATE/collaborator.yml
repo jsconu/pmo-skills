@@ -1,0 +1,26 @@
+name: Become a collaborator
+description: Help write, test and review the skills.
+labels: ["collaborator"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for offering to help. Collaborators can open pull requests, review new skills and test changes against real-world (fictional) cases.
+  - type: textarea
+    id: background
+    attributes:
+      label: Your background
+      description: Your role and the kind of projects or PMO work you've done. A LinkedIn or website link is welcome.
+    validations:
+      required: true
+  - type: textarea
+    id: help
+    attributes:
+      label: How you'd like to help
+      description: For example, write a new skill, test skills against cases, improve the docs, or support another AI assistant.
+    validations:
+      required: true
+  - type: input
+    id: tools
+    attributes:
+      label: AI assistants you use (optional)
+      description: Claude, ChatGPT, Copilot, Gemini or others.
