@@ -4,7 +4,7 @@
 
 Unzip the free bundle to find the individual skill ZIPs for Claude. For ChatGPT and other assistants, [download all skills as one Markdown file](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills-all.md).
 
-By **Justin Scoville, PMP, PgMP**. Published by [Ondatrace](https://ondatrace.com).
+By **[Ondatrace](https://ondatrace.com)**.
 
 > **Get practical AI tips for project managers.** Skills, agents and workflows I actually use to run projects with AI, sent to your inbox. [Join the free email list](https://ondatrace.kit.com/pmo-skills)
 
@@ -50,12 +50,12 @@ PMO Skills isn't in Anthropic's official plugin directory. Claude Code can insta
 claude plugin marketplace add jsconu/pmo-skills
 
 # 2. Install it
-claude plugin install ondatrace-pmo-skills@jsconu
+claude plugin install ondatrace-pmo-skills@ondatrace
 ```
 
 Claude Code calls any repo that offers plugins a "marketplace", which is why the first command uses that word. Nothing is bought, and no account is needed beyond Claude Code itself.
 
-Start a new Claude Code session afterwards so it loads the skills. To update later, run `claude plugin marketplace update jsconu` and then `claude plugin update ondatrace-pmo-skills@jsconu`. To remove it, run `claude plugin uninstall ondatrace-pmo-skills@jsconu`.
+Start a new Claude Code session afterwards so it loads the skills. To update later, run `claude plugin marketplace update ondatrace` and then `claude plugin update ondatrace-pmo-skills@ondatrace`. To remove it, run `claude plugin uninstall ondatrace-pmo-skills@ondatrace`.
 
 </details>
 
@@ -224,4 +224,4 @@ I'm looking for collaborators: project managers, PMO leaders and people building
 
 ## License
 
-[MIT](./LICENSE). Maintained by Justin Scoville. Published by [Ondatrace](https://ondatrace.com).
+[MIT](./LICENSE). Maintained and published by [Ondatrace](https://ondatrace.com).

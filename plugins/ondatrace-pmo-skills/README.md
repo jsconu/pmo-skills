@@ -1,6 +1,6 @@
 # Ondatrace PMO Skills
 
-Agent skills for project managers, sponsors and PMO leaders, by Justin Scoville, PMP, PgMP. They are the checks a PM runs on a meeting, a status report, a slipped date or a steering agenda before anything goes in front of a sponsor.
+Agent skills for project managers, sponsors and PMO leaders, by Ondatrace. They are the checks a PM runs on a meeting, a status report, a slipped date or a steering agenda before anything goes in front of a sponsor.
 
 AI assistants are quick to write a status report and quick to raise a risk. They are much worse at telling a forecast from a commitment, a suggestion from a decision, and a slip that still has ten days of buffer from one that collides. These skills are small, plain-language methods that hold an assistant to that standard.
 

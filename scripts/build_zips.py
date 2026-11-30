@@ -47,7 +47,7 @@ def main() -> None:
         write_combined(dist)
 
 
-COMBINED_HEADER = """# PMO Skills by Justin Scoville: all skills in one file
+COMBINED_HEADER = """# PMO Skills by Ondatrace: all skills in one file
 
 https://github.com/jsconu/pmo-skills (MIT license). Version {version}.
 
