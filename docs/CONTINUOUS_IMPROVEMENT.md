@@ -50,4 +50,4 @@ Limitations:
 
 A scheduled ChatGPT improvement task reviews the repository weekly, triages one defect and, where evidence supports it, opens a draft PR. Scheduling is external to this repository and does not grant GitHub Actions unattended model access. If no suitable case exists, report that clearly and avoid gratuitous edits.
 
-Maintain a small regression case set under `tests/cases/` as cases are accepted. Tests must be fictional, documented and safe to publish.
+Maintain a small regression case set under `evals/<skill-name>/cases/` (see [evals/README.md](../evals/README.md)) as cases are accepted. Tests must be fictional, documented and safe to publish.

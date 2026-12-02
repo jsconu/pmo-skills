@@ -1,5 +1,20 @@
 # Changelog
 
+## Unreleased
+
+- README: new "Staying up to date" section with update steps for each way of installing (Claude app, Claude Code, ChatGPT and other assistants, coding agents), steps for Claude Code users on the old plugin name, how to check your version and how to get release notifications.
+- README: "How the skills get better" now explains both personal learning and the weekly reviewed improvements in one place.
+- Plugin and marketplace are now credited to Ondatrace. The Claude Code marketplace name is now `ondatrace` (was `jsconu`).
+
+## 0.6.0 (2026-11-25)
+
+- Launch, date, impact and status checks can start from authorized project records the assistant can already reach, not only pasted material.
+- The plugin manifest links the privacy policy.
+
+## 0.5.0 (2026-11-23)
+
+- The plugin moved into `plugins/ondatrace-pmo-skills/` and was renamed `ondatrace-pmo-skills` for submission to the Claude directory. Claude Code users on the old `pmo-skills` name need to reinstall (see the README).
+
 ## 0.4.0 (2026-11-22)
 
 - Skills can respond to user corrections and apply preferences when the assistant's memory or workspace supports it. They never silently save or upload project details.
