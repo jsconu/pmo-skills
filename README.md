@@ -1,4 +1,4 @@
-# PMO Skills for Real Project Managers
+# PMO Skills for Project Managers and Leaders
 
 ## [Download all PMO skills (ZIP)](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills-all.zip)
 
