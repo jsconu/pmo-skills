@@ -1,4 +1,4 @@
-# PMO Skills for Project Managers and Leaders
+# AI Skills for Project Managers, Team Leads and Anyone Who Owns a Deadline
 
 ## [Download all PMO skills (ZIP)](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills-all.zip)
 
