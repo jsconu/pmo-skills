@@ -8,7 +8,7 @@ By **[Ondatrace](https://ondatrace.com)**.
 
 > **Get practical AI tips for project managers.** Skills, agents and workflows I actually use to run projects with AI, sent to your inbox. [Join the free email list](https://ondatrace.kit.com/pmo-skills)
 
-**Find these useful?** [Star this repo](https://github.com/jsconu/pmo-skills) so you hear about new skills, and [follow me on GitHub](https://github.com/jsconu). I follow back. Want to help build them? [Become a collaborator](#become-a-collaborator).
+**Find these useful?** [Star this repo](https://github.com/jsconu/pmo-skills) and [follow me on GitHub](https://github.com/jsconu). I follow back. To hear when a new version comes out, see [Staying up to date](#staying-up-to-date). Want to help build them? [Become a collaborator](#become-a-collaborator).
 
 Agent skills for project managers, sponsors and PMO leaders: the checks I run on a meeting, a status report, a slipped date or a steering agenda before anything goes in front of a sponsor.
 
@@ -95,11 +95,37 @@ Once the skills are installed (or attached to your workspace), you don't need a 
 
 **Not sure which skill you need?** Look up [the moment you're in](#reference). If you installed in Claude Code, you can also type `/ask-justin` (or `/pmo-skills:ask-justin`) and describe your situation, and it will point you to the right skill. That command only exists after Step 1, and only in Claude Code; it isn't part of the Claude app downloads.
 
-## The skills can learn your preferences
+## How the skills get better
 
-When you correct a skill's judgment or tell it how you prefer to work, it can use that feedback to improve its next answers **within the context it can access**. For example, if a two-day slip still has ten days of buffer, it should correct the escalation and remember to check real downstream impact before escalating again.
+Nothing in these skills changes on its own. They get better in two separate ways.
 
-**Important:** Uploading a skill ZIP does not give it automatic, permanent memory or permission to modify itself. For lasting customization, ask your assistant to summarize a non-sensitive preference and save it in your own Project/workspace instructions if supported. The assistant should ask permission before saving. It never sends your project materials back to this repository. See [Personal learning](./docs/PERSONAL_LEARNING.md). Public improvements still go through [reviewed pull requests](./docs/CONTINUOUS_IMPROVEMENT.md).
+**1. In your own workspace, from your corrections.** When you correct a skill's judgment or tell it how you prefer to work, it uses that feedback for the rest of the conversation. For example, if it escalates a two-day slip that still has ten days of buffer, tell it so, and it should check the real downstream impact before escalating again. To keep a preference beyond one conversation, ask your assistant to summarize it and save it to your Project or workspace instructions, if your assistant supports that. The assistant should ask before saving anything. Uploading a skill does not give it permanent memory or permission to edit itself, and nothing you share is ever sent back to this repository. See [Personal learning](./docs/PERSONAL_LEARNING.md).
+
+**2. For everyone, through reviewed releases.** When someone reports a case a skill got wrong, it is rebuilt as a fictional test. The fix is checked against that test and against earlier cases, so it doesn't break something else, and a person reviews it before it ships. One reported problem is picked up this way each week. Approved fixes go out in a new numbered release, listed in the [changelog](./CHANGELOG.md). Your installed copy does not change until you update it (see below). Details: [continuous improvement process](./docs/CONTINUOUS_IMPROVEMENT.md). Found a case a skill gets wrong? [Report it](https://github.com/jsconu/pmo-skills/issues/new?template=case.yml).
+
+## Staying up to date
+
+Your copy stays at the version you installed. To get the latest, follow the step for how you installed:
+
+| How you installed | How to update |
+| --- | --- |
+| **Claude app** (uploaded ZIPs) | Download the skill's ZIP again from the [list below](#reference), or [all of them](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills-all.zip). The links always point to the latest release. In Claude, open **Settings > Capabilities > Skills**, delete your old copy of that skill, then upload the new ZIP. Preferences you saved in your Project instructions are kept, because they live there, not in the skill. |
+| **Claude Code** | Run `claude plugin marketplace update ondatrace`, then `claude plugin update ondatrace-pmo-skills@ondatrace`, then start a new session. |
+| **ChatGPT, Grok, Gemini, Copilot** | Download [pmo-skills-all.md](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills-all.md) again and replace the attached file in your Project, GPT, Gem or notebook. Your instructions text stays the same. If you paste skills as you go, copy them from this repo each time and you always have the latest. |
+| **Codex, Cursor and other coding agents** | Run `npx skills check` to see whether updates are available, then `npx skills update` to install them. |
+
+**Installed in Claude Code before 30 November 2026?** The plugin was renamed, so the update commands above won't find your copy. Remove the old one and install again:
+
+```bash
+claude plugin uninstall pmo-skills@jsconu        # or ondatrace-pmo-skills@jsconu, whichever you have
+claude plugin marketplace remove jsconu
+claude plugin marketplace add jsconu/pmo-skills
+claude plugin install ondatrace-pmo-skills@ondatrace
+```
+
+**Which version do I have?** The first lines of `pmo-skills-all.md` show its version number. For ZIPs, compare the day you downloaded with the date of the newest release on the [Releases page](https://github.com/jsconu/pmo-skills/releases). If a release came out after your download, there's a newer version.
+
+**Hear when a new version is out.** On this repo, click **Watch > Custom > Releases** and GitHub will notify you of each new release. For new skills and practical tips, [join the free email list](https://ondatrace.kit.com/pmo-skills).
 
 ## Why these skills exist
 
@@ -216,7 +242,7 @@ The most useful thing you can send is a **case**: a fictional situation where a 
 
 Please never paste real project material, names or client details into an issue.
 
-**How the skills improve:** Each week, reported failures can be reproduced against the current skill and a plain assistant, tested for regressions, and proposed as a **draft pull request** for maintainer review. Nothing changes automatically for existing users. See the [continuous improvement process](./docs/CONTINUOUS_IMPROVEMENT.md).
+**What happens to your case:** see [How the skills get better](#how-the-skills-get-better).
 
 ### Become a collaborator
 
