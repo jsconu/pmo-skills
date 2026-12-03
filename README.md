@@ -4,7 +4,7 @@
 
 Unzip the free bundle to find the individual skill ZIPs for Claude. For ChatGPT and other assistants, [download all skills as one Markdown file](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills-all.md).
 
-By **[Ondatrace](https://ondatrace.com)**.
+PMO Skills is for individual use in the AI you already use. [Ondatrace for teams](https://ondatrace.com/ai-skills/#ondatrace) gives colleagues a shared place to check deadlines and risks across tools and follow up on decisions.
 
 > **Get practical AI tips for project managers.** Skills, agents and workflows I actually use to run projects with AI, sent to your inbox. [Join the free email list](https://ondatrace.kit.com/pmo-skills)
 
