@@ -4,9 +4,9 @@
 
 Unzip the free bundle to find the individual skill ZIPs for Claude. For ChatGPT and other assistants, [download all skills as one Markdown file](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills-all.md).
 
-PMO Skills is for individual use in the AI you already use. [Ondatrace for teams](https://ondatrace.com/ai-skills/#ondatrace) gives colleagues a shared place to check deadlines and risks across tools and follow up on decisions.
+PMO Skills is for individual use in the AI you already use. [Ondatrace Delivery Agents](https://github.com/jsconu/ondatrace-delivery-agents) gives colleagues a shared place to check deadlines and risks across tools and follow up on decisions.
 
-**Find these useful?** [Star this repo](https://github.com/jsconu/pmo-skills) so you hear about new skills, and [follow me on GitHub](https://github.com/jsconu). I follow back. Want to help build them? [Become a collaborator](#become-a-collaborator).
+**Find these useful?** Star the repository to follow its development, or [contribute a reproducible example or feedback](#contributing). Want to help build them? [Become a collaborator](#become-a-collaborator).
 
 Agent skills for project managers, sponsors and PMO leaders: the checks I run on a meeting, a status report, a slipped date or a steering agenda before anything goes in front of a sponsor.
 
@@ -15,6 +15,12 @@ AI assistants are quick to write a status report and quick to raise a risk. They
 **Free, and nothing to sign up for.** You don't need an Ondatrace account or any other account beyond the AI assistant you already use. Connected checks use the tools already available in your assistant. Files and excerpts work without connectors.
 
 Use them, adapt them, pass them to a colleague. If you hit a case they get wrong, [tell me](#contributing).
+
+## Evaluation and feedback
+
+Explore the [example inputs and outputs](examples), [evaluation materials](evals) and [multi-skill workflows](workflows). These help test whether an assistant distinguishes evidence from assumptions, preserves commitments and escalates decisions appropriately.
+
+If you use a skill in practice, please share what task it helped with, what needed correcting and whether it saved time. Use synthetic or fully redacted examples; never post employer or customer information. Independent feedback is especially valuable at this early stage.
 
 ## Start with the decision you need to make
 
