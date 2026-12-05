@@ -1,5 +1,7 @@
 # AI Skills for Project Managers, Team Leads and Anyone Who Owns a Deadline
 
+[![skills.sh](https://skills.sh/b/jsconu/pmo-skills)](https://skills.sh/jsconu/pmo-skills)
+
 ## [Download all PMO skills (ZIP)](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills-all.zip)
 
 Unzip the free bundle to find the individual skill ZIPs for Claude. For ChatGPT and other assistants, [download all skills as one Markdown file](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills-all.md).
@@ -87,9 +89,14 @@ What each assistant offers, and what it limits by plan, changes often. If one op
 <details>
 <summary><strong>Codex, Cursor and other coding agents</strong></summary>
 
+Browse the [Skills.sh catalog](https://skills.sh/jsconu/pmo-skills) as it becomes indexed, or install directly from GitHub with the Skills CLI (requires Node.js):
+
 ```bash
+npx skills@latest add jsconu/pmo-skills --list
 npx skills@latest add jsconu/pmo-skills
 ```
+
+The first command previews available skills; the second lets you select which skills and supported agent to install. For the Claude web app, use the ZIP downloads above.
 
 </details>
 
