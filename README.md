@@ -1,6 +1,6 @@
 # AI Skills for Project Managers, Team Leads and Anyone Who Owns a Deadline
 
-[![skills.sh](https://skills.sh/b/jsconu/pmo-skills)](https://skills.sh/jsconu/pmo-skills)
+[![Skills CLI — Install](https://img.shields.io/badge/Skills_CLI-Install-0d9488)](#step-1-install-the-skills)
 
 ## [Download all PMO skills (ZIP)](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills-all.zip)
 
