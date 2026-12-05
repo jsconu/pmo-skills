@@ -74,3 +74,7 @@ for bucket, title, blurb in BUCKETS:
 rt = rt.split("<!-- map:start -->")[0] + "<!-- map:start -->\n\n" + "\n".join(m) + "<!-- map:end -->" + rt.split("<!-- map:end -->")[1]
 router.write_text(rt, encoding="utf-8")
 print("generated", len(data["skills"]), "plugin skills")
+
+# Refresh marketplace mirrors after generating the router and docs.
+import subprocess
+subprocess.run([sys.executable, str(ROOT / "scripts/sync_marketplace_skills.py")], check=True)
