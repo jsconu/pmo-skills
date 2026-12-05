@@ -19,6 +19,8 @@ def check(condition: bool, message: str) -> None:
 
 
 def main() -> int:
+    import subprocess
+    subprocess.run([sys.executable, str(ROOT / "scripts/sync_marketplace_skills.py"), "--check"], check=True)
     manifest = json.loads((ROOT / PLUGIN / ".claude-plugin/plugin.json").read_text(encoding="utf-8"))
     declared = manifest["skills"]
     check(bool(re.fullmatch(r"\d+\.\d+\.\d+", manifest["version"])), "Invalid semantic version")
