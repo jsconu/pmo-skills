@@ -1,4 +1,77 @@
 {
   "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
-  "paths": ["./plugins/ondatrace-pmo-skills/skills"]
+  "paths": [
+    "./plugins/ondatrace-pmo-skills/skills"
+  ],
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Start Here",
+      "description": "Choose the right PMO skill.",
+      "skills": [
+        "ask-justin"
+      ]
+    },
+    {
+      "title": "Planning and Scope",
+      "description": "Charters, sponsors, project discovery and backlog priorities.",
+      "skills": [
+        "draft-the-charter",
+        "find-the-projects",
+        "interview-the-sponsor",
+        "prioritize-the-backlog"
+      ]
+    },
+    {
+      "title": "Weekly Delivery",
+      "description": "Meeting actions, stakeholder updates, risk triage and weekly status reporting.",
+      "skills": [
+        "debrief-the-meeting",
+        "draft-the-stakeholder-update",
+        "triage-the-risks",
+        "write-the-weekly-update"
+      ]
+    },
+    {
+      "title": "Risk and Dependencies",
+      "description": "Challenge reports, reconcile milestone dates and assess changes and downstream impact.",
+      "skills": [
+        "challenge-my-status",
+        "reconcile-the-dates",
+        "review-a-change-request",
+        "trace-the-impact"
+      ]
+    },
+    {
+      "title": "Portfolio Management",
+      "description": "Leadership reporting, capacity planning, risk rollups and steering reviews.",
+      "skills": [
+        "build-the-portfolio-report",
+        "choose-todays-focus",
+        "find-capacity-conflicts",
+        "group-portfolio-risks",
+        "prep-the-portfolio-review"
+      ]
+    },
+    {
+      "title": "Decisions and Change",
+      "description": "Trace decisions, confirm outcomes, manage handoffs and plan adoption.",
+      "skills": [
+        "check-the-decision",
+        "plan-change-adoption",
+        "plan-the-handoff",
+        "trace-a-decision"
+      ]
+    },
+    {
+      "title": "Metrics and Learning",
+      "description": "Budget review, success metrics, lessons learned and retrospectives.",
+      "skills": [
+        "check-the-success-metrics",
+        "find-recurring-lessons",
+        "review-the-budget",
+        "run-the-retrospective"
+      ]
+    }
+  ]
 }
