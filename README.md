@@ -20,6 +20,8 @@ Use them, adapt them, pass them to a colleague. If you hit a case they get wrong
 
 ## Evaluation and feedback
 
+**Tried this on a real project?** [Share 30 seconds of feedback](https://docs.google.com/forms/d/e/1FAIpQLSe2jncNAePKjP6USTHAMXmOw1npc4FqrVHAzDYzJNMLroRSrg/viewform?usp=pp_url&entry.729082094=PMO+Skills). Tell me what you tried and where it helped or got stuck. No sign-in. Email optional.
+
 Explore the [example inputs and outputs](examples), [evaluation materials](evals) and [multi-skill workflows](workflows). These help test whether an assistant distinguishes evidence from assumptions, preserves commitments and escalates decisions appropriately.
 
 If you use a skill in practice, please share what task it helped with, what needed correcting and whether it saved time. Use synthetic or fully redacted examples; never post employer or customer information. Independent feedback is especially valuable at this early stage.
