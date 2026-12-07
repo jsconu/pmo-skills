@@ -28,6 +28,7 @@ def main() -> int:
     declared_set = {p.removeprefix("./") for p in declared}
     check(declared_set == expected, f"Manifest mismatch: missing={sorted(expected-declared_set)}, extra={sorted(declared_set-expected)}")
 
+    feedback = (ROOT / "FEEDBACK.md").read_bytes()
     names: set[str] = set()
     for skill in actual:
         raw = skill.read_text(encoding="utf-8")
@@ -48,6 +49,9 @@ def main() -> int:
         if package.is_file():
             with zipfile.ZipFile(package) as z:
                 check(z.testzip() is None, f"Corrupted ZIP {package.name}")
+                feedback_path = f"{name}/FEEDBACK.md"
+                check(feedback_path in z.namelist() and z.read(feedback_path) == feedback,
+                      f"Missing or stale feedback link in {package.name}")
                 check(f"{name}/SKILL.md" in z.namelist(), f"Missing SKILL.md in {package.name}")
                 if f"{name}/SKILL.md" in z.namelist():
                     check(z.read(f"{name}/SKILL.md") == skill.read_bytes(), f"Stale skill contents in {package.name}")
@@ -59,12 +63,14 @@ def main() -> int:
     check(bundle.is_file(), "Missing all-skills ZIP")
     if bundle.is_file():
         with zipfile.ZipFile(bundle) as z:
-            check(set(z.namelist()) == expected_packages, "All-skills ZIP is incomplete")
+            check(set(z.namelist()) == expected_packages | {"FEEDBACK.md"}, "All-skills ZIP is incomplete")
             check(z.testzip() is None, "All-skills ZIP failed integrity check")
     combined = DIST / "pmo-skills-all.md"
     check(combined.is_file(), "Missing combined Markdown")
     if combined.is_file():
         text = combined.read_text(encoding="utf-8")
+        check(feedback.decode("utf-8").split("\n\n", 1)[1].strip() in text,
+              "Combined Markdown missing feedback link")
         check(f"Version {manifest['version']}." in text, "Combined Markdown has wrong version")
         for name in sorted(names - {"ask-justin"}):
             check(f"SKILL: {name}" in text, f"Combined Markdown missing {name}")
