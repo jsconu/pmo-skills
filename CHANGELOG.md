@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.0 (2026-12-15)
+
+- Added `pmo-skills.zip`: one Claude skill that holds all 25 methods. Upload it once, describe your situation in plain words, and Claude picks the right method. It's built from the individual skill folders, so it never drifts from them.
+- README: the one-upload skill is now the recommended Claude setup. Individual skill ZIPs and the bundle of them are still published.
+
 ## 0.4.0 (2026-11-22)
 
 - Skills can respond to user corrections and apply preferences when the assistant's memory or workspace supports it. They never silently save or upload project details.
