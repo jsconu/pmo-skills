@@ -56,7 +56,7 @@ def main() -> int:
                 if f"{name}/SKILL.md" in z.namelist():
                     check(z.read(f"{name}/SKILL.md") == skill.read_bytes(), f"Stale skill contents in {package.name}")
 
-    packages = {p.name for p in DIST.glob("*.zip")} - {"pmo-skills-all.zip"}
+    packages = {p.name for p in DIST.glob("*.zip")} - {"pmo-skills-all.zip", "pmo-skills.zip"}
     expected_packages = {f"{p.parent.name}.zip" for p in actual if p.parent.name != "ask-justin"}
     check(packages == expected_packages, "Individual ZIP files do not match source skill list")
     bundle = DIST / "pmo-skills-all.zip"
@@ -65,6 +65,29 @@ def main() -> int:
         with zipfile.ZipFile(bundle) as z:
             check(set(z.namelist()) == expected_packages | {"FEEDBACK.md"}, "All-skills ZIP is incomplete")
             check(z.testzip() is None, "All-skills ZIP failed integrity check")
+    one = DIST / "pmo-skills.zip"
+    check(one.is_file(), "Missing one-upload skill pmo-skills.zip")
+    if one.is_file():
+        with zipfile.ZipFile(one) as z:
+            check(z.testzip() is None, "One-upload skill ZIP failed integrity check")
+            listed = set(z.namelist())
+            check("pmo-skills/SKILL.md" in listed, "One-upload skill is missing its SKILL.md")
+            check(z.read("pmo-skills/FEEDBACK.md") == feedback if "pmo-skills/FEEDBACK.md" in listed else False,
+                  "One-upload skill has a missing or stale feedback link")
+            if "pmo-skills/SKILL.md" in listed:
+                router = z.read("pmo-skills/SKILL.md").decode("utf-8")
+                head = router.split("---", 2)[1] if router.startswith("---\n") else ""
+                check(re.search(r"^name:\s*pmo-skills\s*$", head, re.M) is not None, "One-upload skill has the wrong name")
+                desc = re.search(r"^description:\s*(.+)$", head, re.M)
+                check(bool(desc) and len(desc.group(1).strip()) <= 1024, "One-upload skill description missing or over 1024 characters")
+            for skill in actual:
+                name = skill.parent.name
+                if name == "ask-justin":
+                    continue
+                arc = f"pmo-skills/skills/{name}/SKILL.md"
+                check(arc in listed and z.read(arc) == skill.read_bytes(), f"One-upload skill missing or stale: {name}")
+                if "pmo-skills/SKILL.md" in listed:
+                    check(f"skills/{name}/SKILL.md" in router, f"One-upload skill index missing {name}")
     combined = DIST / "pmo-skills-all.md"
     check(combined.is_file(), "Missing combined Markdown")
     if combined.is_file():

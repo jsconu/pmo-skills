@@ -2,9 +2,9 @@
 
 [![Skills CLI — Install](https://img.shields.io/badge/Skills_CLI-Install-0d9488)](#step-1-install-the-skills)
 
-## [Download all PMO skills (ZIP)](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills-all.zip)
+## [Download all PMO skills as one Claude upload (ZIP)](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills.zip)
 
-Unzip the free bundle to find the individual skill ZIPs for Claude. For ChatGPT and other assistants, [download all skills as one Markdown file](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills-all.md).
+Upload it once and Claude picks the right skill for whatever you ask. Prefer separate skills? [Download the bundle of individual skill ZIPs](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills-all.zip). For ChatGPT and other assistants, [download all skills as one Markdown file](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills-all.md).
 
 PMO Skills is for individual use in the AI you already use. [Ondatrace Delivery Agents](https://github.com/jsconu/ondatrace-delivery-agents) gives colleagues a shared place to check deadlines and risks across tools and follow up on decisions.
 
@@ -41,8 +41,11 @@ Pick the option for the tool you use.
 <details open>
 <summary><strong>Claude (claude.ai, desktop or mobile)</strong>: most people start here</summary>
 
-1. Pick a skill in the [list below](#reference) and click **Download** to get its ZIP. Or take [all of them in one ZIP](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills-all.zip) and unzip it to upload the ones you want.
-2. In Claude, open **Settings > Capabilities**, make sure code execution and file creation are on, then upload the ZIP under **Skills**. Repeat for each skill you want.
+1. Download **[pmo-skills.zip](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills.zip)**. It's one skill that holds all of them.
+2. In Claude, open **Settings > Capabilities**, make sure code execution and file creation are on, then upload the ZIP under **Skills**. Don't unzip it first.
+3. Ask about your project in your own words, like "check this status report before I send it." Claude picks the right method and tells you which one it used.
+
+Want only a few? Pick a skill in the [list below](#reference) and click **Download** to get its own ZIP, then upload it the same way. Use one approach or the other, not both, so Claude doesn't see the same skill twice.
 
 You can upload skills on any Claude plan, including Claude's own free plan. If you use Claude through your employer, your Claude admin may need to switch skills on first. If you can't upload, open the skill's `SKILL.md`, copy the text, and paste it into the chat before your material instead. [Claude's instructions](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
 
