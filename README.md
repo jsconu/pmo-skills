@@ -1,5 +1,7 @@
 # AI Skills for Project Managers, Team Leads and Anyone Who Owns a Deadline
 
+[![PMO Skills filtered downloads](https://raw.githubusercontent.com/jsconu/Ondatrace-Overview/master/ai-skills/pmo-downloads.svg)](https://github.com/jsconu/Ondatrace-Overview#ai-skill-downloads "GitHub file downloads with likely bulk tests excluded")
+
 [![Skills CLI — Install](https://img.shields.io/badge/Skills_CLI-Install-0d9488)](#step-1-install-the-skills)
 
 ## [Download all PMO skills as one Claude upload (ZIP)](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills.zip)
