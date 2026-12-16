@@ -1,32 +1,26 @@
-# AI Skills for Project Managers, Team Leads and Anyone Who Owns a Deadline
+# PMO Skills | AI skills for project managers and team leads
 
 [![PMO Skills filtered downloads](https://raw.githubusercontent.com/jsconu/Ondatrace-Overview/master/ai-skills/pmo-downloads.svg)](https://github.com/jsconu/Ondatrace-Overview#ai-skill-downloads "GitHub file downloads with likely bulk tests excluded")
 
-[![Skills CLI — Install](https://img.shields.io/badge/Skills_CLI-Install-0d9488)](#step-1-install-the-skills)
+Check a status report before it goes to a sponsor, find out who agreed to an action, or see whether a slipped date changes the launch. PMO Skills gives you 25 free methods to use in Claude, ChatGPT and other AI assistants. No Ondatrace account required.
 
-## [Download all PMO skills as one Claude upload (ZIP)](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills.zip)
+**[Download one ZIP for Claude](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills.zip)** · **[Get one Markdown file for ChatGPT and other assistants](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills-all.md)**
 
-Upload it once and Claude picks the right skill for whatever you ask. Prefer separate skills? [Download the bundle of individual skill ZIPs](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills-all.zip). For ChatGPT and other assistants, [download all skills as one Markdown file](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills-all.md).
+[Setup instructions](#step-1-install-the-skills) · [All 25 skills](#reference) · [Updates](#staying-up-to-date) · [Contribute](#contributing)
 
-PMO Skills is for individual use in the AI you already use. [Ondatrace Delivery Agents](https://github.com/jsconu/ondatrace-delivery-agents) gives colleagues a shared place to check deadlines and risks across tools and follow up on decisions.
+## Try one in five minutes
 
-**Find these useful?** Star the repository to follow its development, or [contribute a reproducible example or feedback](#contributing). Want to help build them? [Become a collaborator](#become-a-collaborator).
+Pick a question, copy the boxed text into a new chat and compare the result with the worked answer. Each example uses fictional records. You can try all three without installing anything or connecting a work account.
 
-Agent skills for project managers, sponsors and PMO leaders: the checks I run on a meeting, a status report, a slipped date or a steering agenda before anything goes in front of a sponsor.
+| Question | What a good answer catches |
+| --- | --- |
+| [Can I still report green?](examples/challenge-my-status.md) | A vendor forecast quietly replaced the date the sponsor approved. |
+| [Who owns the follow-up?](examples/debrief-the-meeting.md) | Someone suggested an owner. Did that person accept? |
+| [Should I escalate a vendor delay?](examples/trace-the-impact.md) | The remaining buffer may protect the next milestone. |
 
-AI assistants are quick to write a status report and quick to raise a risk. They are much worse at the part of the job that matters: telling a forecast from a commitment, a suggestion from a decision, and a slip that still has ten days of buffer from one that collides. These skills are small, plain-language methods that hold an assistant to that standard. Start by asking about a project in your assistant. The launch, date, impact and status checks can use authorized project records. A file or pasted excerpt also works.
+**Want to save these exercises?** Click **☆ Star** [at the top of the repository](https://github.com/jsconu/pmo-skills) or bookmark this page. For release alerts, choose **Watch > Custom > Releases** on GitHub.
 
-**Free, and nothing to sign up for.** You don't need an Ondatrace account or any other account beyond the AI assistant you already use. Connected checks use the tools already available in your assistant. Files and excerpts work without connectors.
-
-Use them, adapt them, pass them to a colleague. If you hit a case they get wrong, [tell me](#contributing).
-
-## Evaluation and feedback
-
-**Tried this on a real project?** [Share 30 seconds of feedback](https://docs.google.com/forms/d/e/1FAIpQLSe2jncNAePKjP6USTHAMXmOw1npc4FqrVHAzDYzJNMLroRSrg/viewform?usp=pp_url&entry.729082094=PMO+Skills). Tell me what you tried and where it helped or got stuck. No sign-in. Email optional.
-
-Explore the [example inputs and outputs](examples), [evaluation materials](evals) and [multi-skill workflows](workflows). These help test whether an assistant distinguishes evidence from assumptions, preserves commitments and escalates decisions appropriately.
-
-If you use a skill in practice, please share what task it helped with, what needed correcting and whether it saved time. Use synthetic or fully redacted examples; never post employer or customer information. Independent feedback is especially valuable at this early stage.
+Working across a team? [Ondatrace Delivery Agents](https://github.com/jsconu/ondatrace-delivery-agents) helps colleagues track commitments, decisions and risks across projects.
 
 ## Start with the decision you need to make
 
@@ -38,18 +32,18 @@ If you use a skill in practice, please share what task it helped with, what need
 
 ## Step 1: Install the skills
 
-Pick the option for the tool you use.
+Pick the option for the tool you use. [Skip to coding agents](#codex-cursor-and-other-coding-agents). Prefer individual uploads? [Download the bundle of separate ZIPs](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills-all.zip).
 
 <details open>
-<summary><strong>Claude (claude.ai, desktop or mobile)</strong>: most people start here</summary>
+<summary><strong>Claude app</strong></summary>
 
 1. Download **[pmo-skills.zip](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills.zip)**. It's one skill that holds all of them.
-2. In Claude, open **Settings > Capabilities**, make sure code execution and file creation are on, then upload the ZIP under **Skills**. Don't unzip it first.
+2. In Claude, open [Plugins](https://claude.ai/plugins), choose **Add > Upload plugin** and upload the ZIP as it is. If your sidebar shows **Customize**, use **Customize > Skills > + > Create skill > Upload a skill**. Enable the skill.
 3. Ask about your project in your own words, like "check this status report before I send it." Claude picks the right method and tells you which one it used.
 
 Want only a few? Pick a skill in the [list below](#reference) and click **Download** to get its own ZIP, then upload it the same way. Use one approach or the other, not both, so Claude doesn't see the same skill twice.
 
-You can upload skills on any Claude plan, including Claude's own free plan. If you use Claude through your employer, your Claude admin may need to switch skills on first. If you can't upload, open the skill's `SKILL.md`, copy the text, and paste it into the chat before your material instead. [Claude's instructions](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+If your organization restricts uploads, check [Claude's setup guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude) or use the paste option below.
 
 </details>
 
@@ -75,7 +69,7 @@ Start a new Claude Code session afterwards so it loads the skills. To update lat
 <details>
 <summary><strong>ChatGPT, Grok, Gemini, Copilot and other assistants</strong></summary>
 
-These assistants don't install Claude skill ZIPs, but the skills are plain text, so they work there too. Download **[pmo-skills-all.md](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills-all.md)**, one file that holds every skill, then pick one of these:
+Download **[pmo-skills-all.md](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills-all.md)**, one file that holds every skill, then pick one of these:
 
 **Set it up once (recommended).** Most assistants let you keep files and standing instructions in a workspace: a **Project** in ChatGPT or Grok, a custom **GPT** in ChatGPT, a **Gem** in Gemini, or a notebook or agent in Copilot. Create one, attach `pmo-skills-all.md`, and paste this into its instructions:
 
@@ -93,10 +87,11 @@ What each assistant offers, and what it limits by plan, changes often. If one op
 
 </details>
 
-<details>
-<summary><strong>Codex, Cursor and other coding agents</strong></summary>
+### Codex, Cursor and other coding agents
 
-Browse the [Skills.sh catalog](https://skills.sh/jsconu/pmo-skills) as it becomes indexed, or install directly from GitHub with the Skills CLI (requires Node.js):
+[![Skills CLI install](https://img.shields.io/badge/Skills_CLI-Install-0d9488)](https://github.com/vercel-labs/skills)
+
+Use the Skills CLI with Node.js to preview and install skills from GitHub.
 
 ```bash
 npx skills@latest add jsconu/pmo-skills --list
@@ -105,13 +100,19 @@ npx skills@latest add jsconu/pmo-skills
 
 The first command previews available skills; the second lets you select which skills and supported agent to install. For the Claude web app, use the ZIP downloads above.
 
-</details>
-
 ## Step 2: Use them
 
 Once the skills are installed (or attached to your workspace), you don't need a special command. Start with a question such as "Can the Harbor launch still go ahead Thursday?" or "Check the Harbor status draft before I send it." Name the project or link a work item if it is not already in context. The connected checks will look for relevant records they can access. If a key source is unavailable, provide a link, file or excerpt.
 
-**Not sure which skill you need?** Look up [the moment you're in](#reference). If you installed in Claude Code, you can also type `/ask-justin` (or `/pmo-skills:ask-justin`) and describe your situation, and it will point you to the right skill. That command only exists after Step 1, and only in Claude Code; it isn't part of the Claude app downloads.
+**Not sure which skill you need?** [Browse by task](#reference). In Claude Code, type `/`, select the plugin's `ask-justin` skill and describe your situation. This guide is separate from the 25 downloadable skills.
+
+## Staying up to date
+
+Check the [latest release](https://github.com/jsconu/pmo-skills/releases/latest) and [changelog](CHANGELOG.md) before updating. Keep a copy of your own instructions so you can reuse them.
+
+- In the **Claude app**, download the latest ZIP, replace your older upload and check that only one copy is enabled.
+- In **ChatGPT and other assistants**, replace the attached `pmo-skills-all.md` file in your workspace or use the latest text in a new chat.
+- For **Claude Code**, follow the update commands in [Step 1](#step-1-install-the-skills), then start a new session.
 
 ## The skills can learn your preferences
 
@@ -155,7 +156,7 @@ When you correct a skill's judgment or tell it how you prefer to work, it can us
 
 ## Reference
 
-Organised by the moment you need help. Every skill can be picked up automatically when the task fits, except `ask-justin`, which you run by name.
+Browse the 25 downloadable skills by task. The Claude Code plugin also includes `ask-justin` to help you choose.
 
 <!-- skills:start -->
 
@@ -228,17 +229,27 @@ Money, metrics and lessons.
 
 <!-- skills:end -->
 
+## Evaluation and feedback
+
+**Tried a skill?** [Share 30 seconds of feedback](https://docs.google.com/forms/d/e/1FAIpQLSe2jncNAePKjP6USTHAMXmOw1npc4FqrVHAzDYzJNMLroRSrg/viewform?usp=pp_url&entry.729082094=PMO+Skills). Tell me what worked or where you got stuck. Use fictional examples only. No sign-in. Email optional.
+
+Explore the [example inputs and outputs](examples), [evaluation materials](evals) and [multi-skill workflows](workflows). These help test whether an assistant distinguishes evidence from assumptions, preserves commitments and escalates decisions appropriately.
+
 ## Contributing
 
-The most useful thing you can send is a **case**: a fictional situation where a skill got the call wrong, with what you'd have done instead. [Open a case](https://github.com/jsconu/pmo-skills/issues/new?template=case.yml). Want a skill that isn't here? [Suggest it](https://github.com/jsconu/pmo-skills/issues/new?template=idea.yml). Read [SCOPE.md](./SCOPE.md) first.
+The most useful contribution is a fictional example where a skill got the call wrong. [Report a case](https://github.com/jsconu/pmo-skills/issues/new?template=case.yml) and explain what you would have done. For a new skill, check [the scope](SCOPE.md) and [suggest an idea](https://github.com/jsconu/pmo-skills/issues/new?template=idea.yml).
 
-Please never paste real project material, names or client details into an issue.
+Share only fictional examples. Leave out employer records, customer data and real names. Read the [contribution guide](CONTRIBUTING.md) before opening a pull request.
 
 **How the skills improve:** Each week, reported failures can be reproduced against the current skill and a plain assistant, tested for regressions, and proposed as a **draft pull request** for maintainer review. Nothing changes automatically for existing users. See the [continuous improvement process](./docs/CONTINUOUS_IMPROVEMENT.md).
 
 ### Become a collaborator
 
-I'm looking for collaborators: project managers, PMO leaders and people building with AI agents who want to write, test and review these skills with me. Collaborators can open pull requests and help decide what gets added next. [Tell me a bit about yourself](https://github.com/jsconu/pmo-skills/issues/new?template=collaborator.yml) and I'll add you.
+Project managers, PMO leaders and AI builders can [introduce themselves](https://github.com/jsconu/pmo-skills/issues/new?template=collaborator.yml) to help write and test skills.
+
+## Contributors
+
+Maintained by [Justin Scoville](https://github.com/jsconu). Thank you to everyone who tests a scenario, reports a missed detail or improves a skill. [See code and documentation contributors](https://github.com/jsconu/pmo-skills/graphs/contributors).
 
 ## License
 
