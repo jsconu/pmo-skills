@@ -2,13 +2,13 @@
 
 [![PMO Skills filtered downloads](https://raw.githubusercontent.com/jsconu/Ondatrace-Overview/master/ai-skills/pmo-downloads.svg)](https://github.com/jsconu/Ondatrace-Overview#ai-skill-downloads "GitHub file downloads with likely bulk tests excluded")
 
-Check a status report before it goes to a sponsor, find out who agreed to an action, or see whether a slipped date changes the launch. PMO Skills gives you 25 free methods to use in Claude, ChatGPT and other AI assistants. No Ondatrace account required.
+Check a status report before it goes to a sponsor, find out who agreed to an action, or see whether a slipped date changes the launch. No Ondatrace account required.
 
-The PMO Skills plugin has been **approved for listing in the [Claude Marketplace](https://claude.ai/customize/plugins/id/9704a3e2-8378-4e2d-bd80-1cc4493dd013%40anthropic-plugin-directory?via=directory)**. You can also install it directly from GitHub or download the files below.
+The plugin approved for the **[Claude Marketplace](https://claude.ai/customize/plugins/id/9704a3e2-8378-4e2d-bd80-1cc4493dd013%40anthropic-plugin-directory?via=directory)** includes **26 skills**. You get the same 25 project management skills available in the downloads, plus [`ask-justin`](./plugins/ondatrace-pmo-skills/skills/start-here/ask-justin/SKILL.md), a guide that helps you choose one.
 
 **[Download one ZIP for Claude](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills.zip)** · **[Get one Markdown file for ChatGPT and other assistants](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills-all.md)**
 
-[Setup instructions](#step-1-install-the-skills) · [All 25 skills](#reference) · [Updates](#staying-up-to-date) · [Contribute](#contributing)
+[Setup instructions](#step-1-install-the-skills) · [25 downloadable skills](#reference) · [Updates](#staying-up-to-date) · [Contribute](#contributing)
 
 ## Try one in five minutes
 
