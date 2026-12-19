@@ -4,6 +4,8 @@
 
 Check a status report before it goes to a sponsor, find out who agreed to an action, or see whether a slipped date changes the launch. PMO Skills gives you 25 free methods to use in Claude, ChatGPT and other AI assistants. No Ondatrace account required.
 
+The PMO Skills plugin has been **approved for listing in the [Claude Marketplace](https://claude.com/marketplace/plugins)**. You can also install it directly from GitHub or download the files below.
+
 **[Download one ZIP for Claude](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills.zip)** · **[Get one Markdown file for ChatGPT and other assistants](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills-all.md)**
 
 [Setup instructions](#step-1-install-the-skills) · [All 25 skills](#reference) · [Updates](#staying-up-to-date) · [Contribute](#contributing)
@@ -50,7 +52,7 @@ If your organization restricts uploads, check [Claude's setup guide](https://sup
 <details>
 <summary><strong>Claude Code</strong> (installs straight from this GitHub repo)</summary>
 
-PMO Skills isn't in Anthropic's official plugin directory. Claude Code can install it directly from this repository instead. Run these two commands in your terminal:
+To install PMO Skills directly from this repository, run these two commands in your terminal:
 
 ```bash
 # 1. Tell Claude Code where to find the plugin (this GitHub repo)
