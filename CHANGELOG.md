@@ -5,6 +5,15 @@
 - Added `pmo-skills.zip`: one Claude skill that holds all 25 methods. Upload it once, describe your situation in plain words, and Claude picks the right method. It's built from the individual skill folders, so it never drifts from them.
 - README: the one-upload skill is now the recommended Claude setup. Individual skill ZIPs and the bundle of them are still published.
 
+## 0.6.0 (2026-11-25)
+
+- Launch, date, impact and status checks can start from authorized project records the assistant can already reach, not only pasted material.
+- The plugin manifest links the privacy policy.
+
+## 0.5.0 (2026-11-23)
+
+- The plugin moved into `plugins/ondatrace-pmo-skills/` and was renamed `ondatrace-pmo-skills`. Claude Code users on the old `pmo-skills` name need to reinstall.
+
 ## 0.4.0 (2026-11-22)
 
 - Skills can respond to user corrections and apply preferences when the assistant's memory or workspace supports it. They never silently save or upload project details.

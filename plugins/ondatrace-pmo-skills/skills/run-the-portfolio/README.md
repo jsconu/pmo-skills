@@ -2,7 +2,7 @@
 
 Across projects: steering, capacity, shared risks and where to spend today.
 
-| Skill | What it does | Claude upload |
+| Skill | What it does | Download |
 | --- | --- | --- |
 | **[build-the-portfolio-report](./build-the-portfolio-report/SKILL.md)** | Combine several project status reports into one portfolio report for leadership, with a like-for-like view of every project, the decisions leadership needs to make, the risks and dependencies that cross projects, and the reports that are stale or don't hold up. | [Download](https://github.com/jsconu/pmo-skills/releases/latest/download/build-the-portfolio-report.zip) |
 | **[choose-todays-focus](./choose-todays-focus/SKILL.md)** | From current project briefs and pending decisions, pick the single most useful next action per project and order them for a leader's attention today. | [Download](https://github.com/jsconu/pmo-skills/releases/latest/download/choose-todays-focus.zip) |

@@ -2,7 +2,7 @@
 
 Starting something new: the sponsor, the charter, the project list, the backlog.
 
-| Skill | What it does | Claude upload |
+| Skill | What it does | Download |
 | --- | --- | --- |
 | **[draft-the-charter](./draft-the-charter/SKILL.md)** | Turn kickoff notes, a sponsor interview or a request email into a project charter that labels every field as confirmed, inferred or unconfirmed and lists who can close each gap. | [Download](https://github.com/jsconu/pmo-skills/releases/latest/download/draft-the-charter.zip) |
 | **[find-the-projects](./find-the-projects/SKILL.md)** | Sort a messy batch of notes, emails, tickets or chat exports into the candidate projects and initiatives they describe, with aliases and the boundaries that need a PMO lead to confirm. | [Download](https://github.com/jsconu/pmo-skills/releases/latest/download/find-the-projects.zip) |

@@ -2,7 +2,7 @@
 
 The weekly rhythm of one project: meetings, status, risks and messages.
 
-| Skill | What it does | Claude upload |
+| Skill | What it does | Download |
 | --- | --- | --- |
 | **[debrief-the-meeting](./debrief-the-meeting/SKILL.md)** | Turn a meeting transcript or notes into a handoff that separates what was said, what was decided and what was accepted, with owners and dates left blank where nobody gave them. | [Download](https://github.com/jsconu/pmo-skills/releases/latest/download/debrief-the-meeting.zip) |
 | **[draft-the-stakeholder-update](./draft-the-stakeholder-update/SKILL.md)** | Draft an escalation, customer update or stakeholder message from agreed facts, keeping every material risk, off-track status or open high-severity issue visible rather than softened. | [Download](https://github.com/jsconu/pmo-skills/releases/latest/download/draft-the-stakeholder-update.zip) |

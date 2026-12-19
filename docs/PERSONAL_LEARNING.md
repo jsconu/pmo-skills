@@ -26,7 +26,7 @@ If the user agrees to saving and the host actually offers a durable mechanism, u
 - Do not override: evidence, approved baselines, explicit user instructions, skill safety rules
 ```
 
-For Claude Projects, use project instructions/knowledge that the user controls; for other workspaces, use equivalent user-owned instructions. Claude skill ZIP uploads alone do not guarantee memory or writes between sessions. Claude Code or a coding agent may have files, but must ask before writing. No SaaS account, telemetry or API key is required.
+Use instructions or knowledge the user controls in their own workspace: a ChatGPT or Grok Project, a custom GPT, a Gemini Gem, a Claude Project, a Copilot notebook or the equivalent in other assistants. Uploading or attaching a skill alone does not guarantee memory or writes between sessions in any assistant. A coding agent (Claude Code, Codex, Cursor and others) may be able to write files, but must ask before writing. No SaaS account, telemetry or API key is required.
 
 ## Example
 

@@ -39,7 +39,7 @@ def rows(bucket, link_prefix):
 
 # Bucket READMEs
 for bucket, title, blurb in BUCKETS:
-    lines = [f"# {title}", "", blurb, "", "| Skill | What it does | Claude upload |", "| --- | --- | --- |"]
+    lines = [f"# {title}", "", blurb, "", "| Skill | What it does | Download |", "| --- | --- | --- |"]
     lines += rows(bucket, "./")
     (SKILLS / bucket / "README.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
@@ -53,7 +53,7 @@ plugin.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
 # README reference section
 ref = []
 for bucket, title, blurb in BUCKETS:
-    ref += [f"### {title}", "", blurb, "", "| Skill | What it does | Claude upload |", "| --- | --- | --- |"]
+    ref += [f"### {title}", "", blurb, "", "| Skill | What it does | Download |", "| --- | --- | --- |"]
     ref += rows(bucket, f"{LINK}/{bucket}/")
     ref.append("")
 readme = ROOT / "README.md"

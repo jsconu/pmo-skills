@@ -2,7 +2,7 @@
 
 Money, metrics and lessons.
 
-| Skill | What it does | Claude upload |
+| Skill | What it does | Download |
 | --- | --- | --- |
 | **[check-the-success-metrics](./check-the-success-metrics/SKILL.md)** | Compare success metric definitions, targets and direction with the latest observations, showing movement against each target, missing measures and questions to ask. | [Download](https://github.com/jsconu/pmo-skills/releases/latest/download/check-the-success-metrics.zip) |
 | **[find-recurring-lessons](./find-recurring-lessons/SKILL.md)** | Compare decisions and their outcomes across comparable projects to find candidate lessons, the counterexamples, and the limits on applying them elsewhere. | [Download](https://github.com/jsconu/pmo-skills/releases/latest/download/find-recurring-lessons.zip) |

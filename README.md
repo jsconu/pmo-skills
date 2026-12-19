@@ -164,7 +164,7 @@ Browse the 25 downloadable skills by task. The Claude Code plugin also includes 
 
 Starting something new: the sponsor, the charter, the project list, the backlog.
 
-| Skill | What it does | Claude upload |
+| Skill | What it does | Download |
 | --- | --- | --- |
 | **[draft-the-charter](./plugins/ondatrace-pmo-skills/skills/frame-the-work/draft-the-charter/SKILL.md)** | Turn kickoff notes, a sponsor interview or a request email into a project charter that labels every field as confirmed, inferred or unconfirmed and lists who can close each gap. | [Download](https://github.com/jsconu/pmo-skills/releases/latest/download/draft-the-charter.zip) |
 | **[find-the-projects](./plugins/ondatrace-pmo-skills/skills/frame-the-work/find-the-projects/SKILL.md)** | Sort a messy batch of notes, emails, tickets or chat exports into the candidate projects and initiatives they describe, with aliases and the boundaries that need a PMO lead to confirm. | [Download](https://github.com/jsconu/pmo-skills/releases/latest/download/find-the-projects.zip) |
@@ -175,7 +175,7 @@ Starting something new: the sponsor, the charter, the project list, the backlog.
 
 The weekly rhythm of one project: meetings, status, risks and messages.
 
-| Skill | What it does | Claude upload |
+| Skill | What it does | Download |
 | --- | --- | --- |
 | **[debrief-the-meeting](./plugins/ondatrace-pmo-skills/skills/run-the-week/debrief-the-meeting/SKILL.md)** | Turn a meeting transcript or notes into a handoff that separates what was said, what was decided and what was accepted, with owners and dates left blank where nobody gave them. | [Download](https://github.com/jsconu/pmo-skills/releases/latest/download/debrief-the-meeting.zip) |
 | **[draft-the-stakeholder-update](./plugins/ondatrace-pmo-skills/skills/run-the-week/draft-the-stakeholder-update/SKILL.md)** | Draft an escalation, customer update or stakeholder message from agreed facts, keeping every material risk, off-track status or open high-severity issue visible rather than softened. | [Download](https://github.com/jsconu/pmo-skills/releases/latest/download/draft-the-stakeholder-update.zip) |
@@ -186,7 +186,7 @@ The weekly rhythm of one project: meetings, status, risks and messages.
 
 Before anything goes to a sponsor: check the claims, the dates, the impact of a slip, and whether a change needs approval.
 
-| Skill | What it does | Claude upload |
+| Skill | What it does | Download |
 | --- | --- | --- |
 | **[challenge-my-status](./plugins/ondatrace-pmo-skills/skills/test-the-status/challenge-my-status/SKILL.md)** | Check a draft status report against the last approved report and the supporting evidence, and pick out the few claims a PM should challenge before sending, with both sources and replacement wording. | [Download](https://github.com/jsconu/pmo-skills/releases/latest/download/challenge-my-status.zip) |
 | **[reconcile-the-dates](./plugins/ondatrace-pmo-skills/skills/test-the-status/reconcile-the-dates/SKILL.md)** | Line up the dates in a schedule, a customer commitment and a delivery forecast, work out which refer to the same milestone, show the gap, and say what still needs approval. | [Download](https://github.com/jsconu/pmo-skills/releases/latest/download/reconcile-the-dates.zip) |
@@ -197,7 +197,7 @@ Before anything goes to a sponsor: check the claims, the dates, the impact of a 
 
 Across projects: steering, capacity, shared risks and where to spend today.
 
-| Skill | What it does | Claude upload |
+| Skill | What it does | Download |
 | --- | --- | --- |
 | **[build-the-portfolio-report](./plugins/ondatrace-pmo-skills/skills/run-the-portfolio/build-the-portfolio-report/SKILL.md)** | Combine several project status reports into one portfolio report for leadership, with a like-for-like view of every project, the decisions leadership needs to make, the risks and dependencies that cross projects, and the reports that are stale or don't hold up. | [Download](https://github.com/jsconu/pmo-skills/releases/latest/download/build-the-portfolio-report.zip) |
 | **[choose-todays-focus](./plugins/ondatrace-pmo-skills/skills/run-the-portfolio/choose-todays-focus/SKILL.md)** | From current project briefs and pending decisions, pick the single most useful next action per project and order them for a leader's attention today. | [Download](https://github.com/jsconu/pmo-skills/releases/latest/download/choose-todays-focus.zip) |
@@ -209,7 +209,7 @@ Across projects: steering, capacity, shared risks and where to spend today.
 
 After the decision: did it work, did it land, who owns what, and are people ready.
 
-| Skill | What it does | Claude upload |
+| Skill | What it does | Download |
 | --- | --- | --- |
 | **[check-the-decision](./plugins/ondatrace-pmo-skills/skills/follow-the-decision/check-the-decision/SKILL.md)** | Take a past decision, its expected result and fresh evidence, and say whether the intervention worked, what is still unknown and when to check again. | [Download](https://github.com/jsconu/pmo-skills/releases/latest/download/check-the-decision.zip) |
 | **[plan-change-adoption](./plugins/ondatrace-pmo-skills/skills/follow-the-decision/plan-change-adoption/SKILL.md)** | For a delivery change (a new system, process, date or scope change) and the groups it affects, propose the communications, training and adoption checks needed, labelled as recommendations. | [Download](https://github.com/jsconu/pmo-skills/releases/latest/download/plan-change-adoption.zip) |
@@ -220,7 +220,7 @@ After the decision: did it work, did it land, who owns what, and are people read
 
 Money, metrics and lessons.
 
-| Skill | What it does | Claude upload |
+| Skill | What it does | Download |
 | --- | --- | --- |
 | **[check-the-success-metrics](./plugins/ondatrace-pmo-skills/skills/measure-and-learn/check-the-success-metrics/SKILL.md)** | Compare success metric definitions, targets and direction with the latest observations, showing movement against each target, missing measures and questions to ask. | [Download](https://github.com/jsconu/pmo-skills/releases/latest/download/check-the-success-metrics.zip) |
 | **[find-recurring-lessons](./plugins/ondatrace-pmo-skills/skills/measure-and-learn/find-recurring-lessons/SKILL.md)** | Compare decisions and their outcomes across comparable projects to find candidate lessons, the counterexamples, and the limits on applying them elsewhere. | [Download](https://github.com/jsconu/pmo-skills/releases/latest/download/find-recurring-lessons.zip) |
