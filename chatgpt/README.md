@@ -1,8 +1,14 @@
 # PMO Skills for ChatGPT
 
-**Developer preview.** [Download the skill ZIP](https://raw.githubusercontent.com/jsconu/pmo-skills/chatgpt-skills-preview/chatgpt/ondatrace-pmo-skills.zip) or [inspect the instructions](instructions.md). This build has local package checks. ChatGPT upload, scanning and live response quality still need verification on an eligible account.
+**Developer preview.** [Download the skill ZIP](https://raw.githubusercontent.com/jsconu/pmo-skills/chatgpt-skills-preview/chatgpt/ondatrace-pmo-skills.zip) or [inspect the instructions](instructions.md). Installation and connector availability vary by workspace.
 
 Choose one of 25 project management methods from a single skill. The method index replaces the separate Claude router. Both methods that need the decision log include a copy. Use pasted or uploaded material.
+
+## Continue across chats
+
+Ask to save a reviewed project snapshot in your private Library. In a new private chat, ask to resume the project by its key, or attach the latest private JSON. All three Ondatrace previews use the same format. Keep the original private.
+
+For a refresh, name the specific file, issue or thread to check through an authorized connected app. Refreshes run on request. For team use, review a separate short summary and approve the audience before exporting. Export sends nothing. Verify membership and permissions independently before sharing. See the [save and handoff guide](continuity.md).
 
 ## Try it
 

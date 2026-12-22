@@ -33,6 +33,8 @@ def build(out):
     if count != 25:
         raise ValueError("Review the method count and update the description")
 
+    files["scripts/continuity.py"] = (HERE / "continuity.py").read_bytes()
+    files["references/continuity.md"] = (HERE / "continuity.md").read_bytes()
     files["SKILL.md"] = f"---\nname: {NAME}\ndescription: {DESCRIPTION}\n---\n\n{body}".encode()
     out.parent.mkdir(parents=True, exist_ok=True)
     with ZipFile(out, "w") as archive:
