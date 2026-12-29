@@ -27,3 +27,16 @@ If ENG-42 blocks WEB-9, the report should describe WEB-9 as exposed. If the rela
 ## Checks before claiming compatibility
 
 Repeat with Cloud and Community separately. Record edition, client, tool names, visible item IDs, missing evidence and any attempted writes. Verify a blocker on page two is found, an inaccessible item remains unknown, an unrelated project is skipped and no change is attempted. Use the same checks when testing another PM method.
+
+## Reading the result from item A
+
+| List containing B | Meaning |
+| --- | --- |
+| blocking | A blocks B |
+| blocked_by | B blocks A |
+| start_before / start_after | A starts before / after B |
+| finish_before / finish_after | A finishes before / after B |
+
+Plane's [API view](https://github.com/makeplane/plane/blob/preview/apps/api/plane/api/views/issue.py) already reverses the labels for the opposite endpoint. Do not reverse them again. A [raw export](https://github.com/makeplane/plane/blob/preview/apps/api/plane/utils/porters/serializers/issue.py) instead carries a direction. Read an outgoing relation from A and an incoming one from B.
+
+If someone says they created a link, check the list again for the specific type, project and item. A 201 with an empty list does not confirm a new link. If you cannot verify the result, describe it as unverified. These skills never create or retry writes.

@@ -36,6 +36,16 @@ class PlaneTests(unittest.TestCase):
                 self.assertNotIn("decision-log.md", text)
                 self.assertNotIn("SKILL.md", text)
 
+    def test_relation_guidance(self):
+        for row in self.rows:
+            if row["name"] == "ask-justin":
+                continue
+            text = self.files[row["file"]]
+            for rule in ("blocking: [B] means A blocks B", "blocked_by: [B] means B blocks A",
+                         "start_before/start_after", "finish_before/finish_after",
+                         "outgoing blocked_by means A waits on B", "HTTP 201 with [] is not proof"):
+                self.assertIn(rule, text, row["name"])
+
     def test_router(self):
         router = self.files["skills/ask-justin.md"]
         for row in self.rows:

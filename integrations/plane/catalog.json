@@ -5,7 +5,7 @@
     "variable": "project",
     "file": "skills/draft-the-charter.md",
     "source": "plugins/ondatrace-pmo-skills/skills/frame-the-work/draft-the-charter/SKILL.md",
-    "characters": 3275
+    "characters": 3692
   },
   {
     "name": "find-the-projects",
@@ -13,7 +13,7 @@
     "variable": "scope",
     "file": "skills/find-the-projects.md",
     "source": "plugins/ondatrace-pmo-skills/skills/frame-the-work/find-the-projects/SKILL.md",
-    "characters": 3329
+    "characters": 3746
   },
   {
     "name": "interview-the-sponsor",
@@ -21,7 +21,7 @@
     "variable": "initiative_name",
     "file": "skills/interview-the-sponsor.md",
     "source": "plugins/ondatrace-pmo-skills/skills/frame-the-work/interview-the-sponsor/SKILL.md",
-    "characters": 3713
+    "characters": 4130
   },
   {
     "name": "prioritize-the-backlog",
@@ -29,7 +29,7 @@
     "variable": "project",
     "file": "skills/prioritize-the-backlog.md",
     "source": "plugins/ondatrace-pmo-skills/skills/frame-the-work/prioritize-the-backlog/SKILL.md",
-    "characters": 3207
+    "characters": 3624
   },
   {
     "name": "debrief-the-meeting",
@@ -37,7 +37,7 @@
     "variable": "meeting_notes",
     "file": "skills/debrief-the-meeting.md",
     "source": "plugins/ondatrace-pmo-skills/skills/run-the-week/debrief-the-meeting/SKILL.md",
-    "characters": 4608
+    "characters": 5025
   },
   {
     "name": "draft-the-stakeholder-update",
@@ -45,7 +45,7 @@
     "variable": "project",
     "file": "skills/draft-the-stakeholder-update.md",
     "source": "plugins/ondatrace-pmo-skills/skills/run-the-week/draft-the-stakeholder-update/SKILL.md",
-    "characters": 3929
+    "characters": 4346
   },
   {
     "name": "triage-the-risks",
@@ -53,7 +53,7 @@
     "variable": "project",
     "file": "skills/triage-the-risks.md",
     "source": "plugins/ondatrace-pmo-skills/skills/run-the-week/triage-the-risks/SKILL.md",
-    "characters": 3597
+    "characters": 4014
   },
   {
     "name": "write-the-weekly-update",
@@ -61,7 +61,7 @@
     "variable": "project",
     "file": "skills/write-the-weekly-update.md",
     "source": "plugins/ondatrace-pmo-skills/skills/run-the-week/write-the-weekly-update/SKILL.md",
-    "characters": 3419
+    "characters": 3836
   },
   {
     "name": "challenge-my-status",
@@ -69,7 +69,7 @@
     "variable": "project",
     "file": "skills/challenge-my-status.md",
     "source": "plugins/ondatrace-pmo-skills/skills/test-the-status/challenge-my-status/SKILL.md",
-    "characters": 6090
+    "characters": 6507
   },
   {
     "name": "reconcile-the-dates",
@@ -77,7 +77,7 @@
     "variable": "work_item",
     "file": "skills/reconcile-the-dates.md",
     "source": "plugins/ondatrace-pmo-skills/skills/test-the-status/reconcile-the-dates/SKILL.md",
-    "characters": 4209
+    "characters": 4626
   },
   {
     "name": "review-a-change-request",
@@ -85,7 +85,7 @@
     "variable": "work_item",
     "file": "skills/review-a-change-request.md",
     "source": "plugins/ondatrace-pmo-skills/skills/test-the-status/review-a-change-request/SKILL.md",
-    "characters": 3199
+    "characters": 3616
   },
   {
     "name": "trace-the-impact",
@@ -93,7 +93,7 @@
     "variable": "work_item",
     "file": "skills/trace-the-impact.md",
     "source": "plugins/ondatrace-pmo-skills/skills/test-the-status/trace-the-impact/SKILL.md",
-    "characters": 7155
+    "characters": 7472
   },
   {
     "name": "build-the-portfolio-report",
@@ -101,7 +101,7 @@
     "variable": "project_list",
     "file": "skills/build-the-portfolio-report.md",
     "source": "plugins/ondatrace-pmo-skills/skills/run-the-portfolio/build-the-portfolio-report/SKILL.md",
-    "characters": 5677
+    "characters": 6094
   },
   {
     "name": "choose-todays-focus",
@@ -109,7 +109,7 @@
     "variable": "project_list",
     "file": "skills/choose-todays-focus.md",
     "source": "plugins/ondatrace-pmo-skills/skills/run-the-portfolio/choose-todays-focus/SKILL.md",
-    "characters": 2552
+    "characters": 2969
   },
   {
     "name": "find-capacity-conflicts",
@@ -117,7 +117,7 @@
     "variable": "project_list",
     "file": "skills/find-capacity-conflicts.md",
     "source": "plugins/ondatrace-pmo-skills/skills/run-the-portfolio/find-capacity-conflicts/SKILL.md",
-    "characters": 2903
+    "characters": 3320
   },
   {
     "name": "group-portfolio-risks",
@@ -125,7 +125,7 @@
     "variable": "project_list",
     "file": "skills/group-portfolio-risks.md",
     "source": "plugins/ondatrace-pmo-skills/skills/run-the-portfolio/group-portfolio-risks/SKILL.md",
-    "characters": 3052
+    "characters": 3469
   },
   {
     "name": "prep-the-portfolio-review",
@@ -133,7 +133,7 @@
     "variable": "project_list",
     "file": "skills/prep-the-portfolio-review.md",
     "source": "plugins/ondatrace-pmo-skills/skills/run-the-portfolio/prep-the-portfolio-review/SKILL.md",
-    "characters": 4304
+    "characters": 4721
   },
   {
     "name": "check-the-decision",
@@ -141,7 +141,7 @@
     "variable": "decision_record",
     "file": "skills/check-the-decision.md",
     "source": "plugins/ondatrace-pmo-skills/skills/follow-the-decision/check-the-decision/SKILL.md",
-    "characters": 3867
+    "characters": 4284
   },
   {
     "name": "plan-change-adoption",
@@ -149,7 +149,7 @@
     "variable": "change",
     "file": "skills/plan-change-adoption.md",
     "source": "plugins/ondatrace-pmo-skills/skills/follow-the-decision/plan-change-adoption/SKILL.md",
-    "characters": 3214
+    "characters": 3631
   },
   {
     "name": "plan-the-handoff",
@@ -157,7 +157,7 @@
     "variable": "project",
     "file": "skills/plan-the-handoff.md",
     "source": "plugins/ondatrace-pmo-skills/skills/follow-the-decision/plan-the-handoff/SKILL.md",
-    "characters": 2854
+    "characters": 3271
   },
   {
     "name": "trace-a-decision",
@@ -165,7 +165,7 @@
     "variable": "decision_record",
     "file": "skills/trace-a-decision.md",
     "source": "plugins/ondatrace-pmo-skills/skills/follow-the-decision/trace-a-decision/SKILL.md",
-    "characters": 2968
+    "characters": 3385
   },
   {
     "name": "check-the-success-metrics",
@@ -173,7 +173,7 @@
     "variable": "project",
     "file": "skills/check-the-success-metrics.md",
     "source": "plugins/ondatrace-pmo-skills/skills/measure-and-learn/check-the-success-metrics/SKILL.md",
-    "characters": 2858
+    "characters": 3275
   },
   {
     "name": "find-recurring-lessons",
@@ -181,7 +181,7 @@
     "variable": "project_list",
     "file": "skills/find-recurring-lessons.md",
     "source": "plugins/ondatrace-pmo-skills/skills/measure-and-learn/find-recurring-lessons/SKILL.md",
-    "characters": 2786
+    "characters": 3203
   },
   {
     "name": "review-the-budget",
@@ -189,7 +189,7 @@
     "variable": "project",
     "file": "skills/review-the-budget.md",
     "source": "plugins/ondatrace-pmo-skills/skills/measure-and-learn/review-the-budget/SKILL.md",
-    "characters": 3230
+    "characters": 3647
   },
   {
     "name": "run-the-retrospective",
@@ -197,7 +197,7 @@
     "variable": "project",
     "file": "skills/run-the-retrospective.md",
     "source": "plugins/ondatrace-pmo-skills/skills/measure-and-learn/run-the-retrospective/SKILL.md",
-    "characters": 3026
+    "characters": 3443
   },
   {
     "name": "ask-justin",
