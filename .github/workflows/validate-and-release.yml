@@ -25,6 +25,16 @@ jobs:
         run: python scripts/build_zips.py
       - name: Validate skill metadata and downloads
         run: python scripts/validate_release.py
+      - name: Verify Plane commands and build the preview
+        run: |
+          python scripts/build_plane_skills.py --check --zip dist-plane/plane-pmo-skills.zip
+          python -m unittest discover -s integrations/plane/tests
+      - name: Save Plane preview separately
+        uses: actions/upload-artifact@v4
+        with:
+          name: plane-pmo-skills
+          path: dist-plane/plane-pmo-skills.zip
+          if-no-files-found: error
       - name: Save verified downloads
         uses: actions/upload-artifact@v4
         with:
