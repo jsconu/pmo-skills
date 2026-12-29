@@ -10,6 +10,8 @@ The plugin approved for the **[Claude Marketplace](https://claude.ai/customize/p
 
 [Setup instructions](#step-1-install-the-skills) · [25 downloadable skills](#reference) · [Updates](#staying-up-to-date) · [Contribute](#contributing)
 
+[Try the Plane preview](integrations/plane/README.md) · 26 copyable commands, a fictional launch review and an MCP walkthrough.
+
 ## Try one in five minutes
 
 Pick a question, copy the boxed text into a new chat and compare the result with the worked answer. Each example uses fictional records. You can try all three without installing anything or connecting a work account.

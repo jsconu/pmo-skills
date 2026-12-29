@@ -1,0 +1,210 @@
+[
+  {
+    "name": "draft-the-charter",
+    "description": "Turn kickoff notes, a sponsor interview or a request email into a project charter that labels every field as confirmed, inferred or unconfirmed and lists who can close each gap.",
+    "variable": "project",
+    "file": "skills/draft-the-charter.md",
+    "source": "plugins/ondatrace-pmo-skills/skills/frame-the-work/draft-the-charter/SKILL.md",
+    "characters": 3275
+  },
+  {
+    "name": "find-the-projects",
+    "description": "Sort a messy batch of notes, emails, tickets or chat exports into the candidate projects and initiatives they describe, with aliases and the boundaries that need a PMO lead to confirm.",
+    "variable": "scope",
+    "file": "skills/find-the-projects.md",
+    "source": "plugins/ondatrace-pmo-skills/skills/frame-the-work/find-the-projects/SKILL.md",
+    "characters": 3329
+  },
+  {
+    "name": "interview-the-sponsor",
+    "description": "Interview a sponsor or requester about a new project, one question at a time, until the problem, authority, scope and success criteria are clear enough to charter.",
+    "variable": "initiative_name",
+    "file": "skills/interview-the-sponsor.md",
+    "source": "plugins/ondatrace-pmo-skills/skills/frame-the-work/interview-the-sponsor/SKILL.md",
+    "characters": 3713
+  },
+  {
+    "name": "prioritize-the-backlog",
+    "description": "Put a backlog or list of candidate work into a reasoned order while keeping pinned items and fixed commitments exactly where they are, and show what moved and why.",
+    "variable": "project",
+    "file": "skills/prioritize-the-backlog.md",
+    "source": "plugins/ondatrace-pmo-skills/skills/frame-the-work/prioritize-the-backlog/SKILL.md",
+    "characters": 3207
+  },
+  {
+    "name": "debrief-the-meeting",
+    "description": "Turn a meeting transcript or notes into a handoff that separates what was said, what was decided and what was accepted, with owners and dates left blank where nobody gave them.",
+    "variable": "meeting_notes",
+    "file": "skills/debrief-the-meeting.md",
+    "source": "plugins/ondatrace-pmo-skills/skills/run-the-week/debrief-the-meeting/SKILL.md",
+    "characters": 4608
+  },
+  {
+    "name": "draft-the-stakeholder-update",
+    "description": "Draft an escalation, customer update or stakeholder message from agreed facts, keeping every material risk, off-track status or open high-severity issue visible rather than softened.",
+    "variable": "project",
+    "file": "skills/draft-the-stakeholder-update.md",
+    "source": "plugins/ondatrace-pmo-skills/skills/run-the-week/draft-the-stakeholder-update/SKILL.md",
+    "characters": 3929
+  },
+  {
+    "name": "triage-the-risks",
+    "description": "Read a task list, dependency export and current risk log and find the emerging exposures, each with its trigger, the work affected and a response worth considering (avoid, mitigate, transfer or accept).",
+    "variable": "project",
+    "file": "skills/triage-the-risks.md",
+    "source": "plugins/ondatrace-pmo-skills/skills/run-the-week/triage-the-risks/SKILL.md",
+    "characters": 3597
+  },
+  {
+    "name": "write-the-weekly-update",
+    "description": "Write this week's project status update from last week's report and current evidence, covering what was finished, which milestones moved, which blockers persist and how long, and what decisions are needed.",
+    "variable": "project",
+    "file": "skills/write-the-weekly-update.md",
+    "source": "plugins/ondatrace-pmo-skills/skills/run-the-week/write-the-weekly-update/SKILL.md",
+    "characters": 3419
+  },
+  {
+    "name": "challenge-my-status",
+    "description": "Check a draft status report against the last approved report and the supporting evidence, and pick out the few claims a PM should challenge before sending, with both sources and replacement wording.",
+    "variable": "project",
+    "file": "skills/challenge-my-status.md",
+    "source": "plugins/ondatrace-pmo-skills/skills/test-the-status/challenge-my-status/SKILL.md",
+    "characters": 6090
+  },
+  {
+    "name": "reconcile-the-dates",
+    "description": "Line up the dates in a schedule, a customer commitment and a delivery forecast, work out which refer to the same milestone, show the gap, and say what still needs approval.",
+    "variable": "work_item",
+    "file": "skills/reconcile-the-dates.md",
+    "source": "plugins/ondatrace-pmo-skills/skills/test-the-status/reconcile-the-dates/SKILL.md",
+    "characters": 4209
+  },
+  {
+    "name": "review-a-change-request",
+    "description": "Review a proposed scope, backlog or schedule change against the baseline, identify which committed deliverables and milestones it touches, and route the decision to the right approver.",
+    "variable": "work_item",
+    "file": "skills/review-a-change-request.md",
+    "source": "plugins/ondatrace-pmo-skills/skills/test-the-status/review-a-change-request/SKILL.md",
+    "characters": 3199
+  },
+  {
+    "name": "trace-the-impact",
+    "description": "Trace an upstream slip or change through its dependencies to find which downstream work is exposed, which can still proceed, and how much buffer is left.",
+    "variable": "work_item",
+    "file": "skills/trace-the-impact.md",
+    "source": "plugins/ondatrace-pmo-skills/skills/test-the-status/trace-the-impact/SKILL.md",
+    "characters": 7155
+  },
+  {
+    "name": "build-the-portfolio-report",
+    "description": "Combine several project status reports into one portfolio report for leadership, with a like-for-like view of every project, the decisions leadership needs to make, the risks and dependencies that cross projects, and the reports that are stale or don't hold up.",
+    "variable": "project_list",
+    "file": "skills/build-the-portfolio-report.md",
+    "source": "plugins/ondatrace-pmo-skills/skills/run-the-portfolio/build-the-portfolio-report/SKILL.md",
+    "characters": 5677
+  },
+  {
+    "name": "choose-todays-focus",
+    "description": "From current project briefs and pending decisions, pick the single most useful next action per project and order them for a leader's attention today.",
+    "variable": "project_list",
+    "file": "skills/choose-todays-focus.md",
+    "source": "plugins/ondatrace-pmo-skills/skills/run-the-portfolio/choose-todays-focus/SKILL.md",
+    "characters": 2552
+  },
+  {
+    "name": "find-capacity-conflicts",
+    "description": "Add up each person's allocated hours across projects and find who is over capacity, in which weeks and by how much, with a trade-off for the director to decide.",
+    "variable": "project_list",
+    "file": "skills/find-capacity-conflicts.md",
+    "source": "plugins/ondatrace-pmo-skills/skills/run-the-portfolio/find-capacity-conflicts/SKILL.md",
+    "characters": 2903
+  },
+  {
+    "name": "group-portfolio-risks",
+    "description": "Read risk registers from several projects and group similar exposures, with supporting examples, separating a genuinely shared cause from risks that only sound alike.",
+    "variable": "project_list",
+    "file": "skills/group-portfolio-risks.md",
+    "source": "plugins/ondatrace-pmo-skills/skills/run-the-portfolio/group-portfolio-risks/SKILL.md",
+    "characters": 3052
+  },
+  {
+    "name": "prep-the-portfolio-review",
+    "description": "Turn project briefs and the actions from the last review into a decision-first steering agenda, with the evidence behind each ask, the items the PM can handle without the committee, and a decision log to fill in at the close.",
+    "variable": "project_list",
+    "file": "skills/prep-the-portfolio-review.md",
+    "source": "plugins/ondatrace-pmo-skills/skills/run-the-portfolio/prep-the-portfolio-review/SKILL.md",
+    "characters": 4304
+  },
+  {
+    "name": "check-the-decision",
+    "description": "Take a past decision, its expected result and fresh evidence, and say whether the intervention worked, what is still unknown and when to check again.",
+    "variable": "decision_record",
+    "file": "skills/check-the-decision.md",
+    "source": "plugins/ondatrace-pmo-skills/skills/follow-the-decision/check-the-decision/SKILL.md",
+    "characters": 3867
+  },
+  {
+    "name": "plan-change-adoption",
+    "description": "For a delivery change (a new system, process, date or scope change) and the groups it affects, propose the communications, training and adoption checks needed, labelled as recommendations.",
+    "variable": "change",
+    "file": "skills/plan-change-adoption.md",
+    "source": "plugins/ondatrace-pmo-skills/skills/follow-the-decision/plan-change-adoption/SKILL.md",
+    "characters": 3214
+  },
+  {
+    "name": "plan-the-handoff",
+    "description": "Turn open reviews, follow-ups, owners and dates into a handoff that separates work that is assigned, work that is acknowledged by its owner and work that is actually done.",
+    "variable": "project",
+    "file": "skills/plan-the-handoff.md",
+    "source": "plugins/ondatrace-pmo-skills/skills/follow-the-decision/plan-the-handoff/SKILL.md",
+    "characters": 2854
+  },
+  {
+    "name": "trace-a-decision",
+    "description": "Take an approved change and the team artifacts that should reflect it (plans, tickets, schedules, customer commitments, messages) and show where the decision appears, where the evidence still shows the old position, and who should verify adoption.",
+    "variable": "decision_record",
+    "file": "skills/trace-a-decision.md",
+    "source": "plugins/ondatrace-pmo-skills/skills/follow-the-decision/trace-a-decision/SKILL.md",
+    "characters": 2968
+  },
+  {
+    "name": "check-the-success-metrics",
+    "description": "Compare success metric definitions, targets and direction with the latest observations, showing movement against each target, missing measures and questions to ask.",
+    "variable": "project",
+    "file": "skills/check-the-success-metrics.md",
+    "source": "plugins/ondatrace-pmo-skills/skills/measure-and-learn/check-the-success-metrics/SKILL.md",
+    "characters": 2858
+  },
+  {
+    "name": "find-recurring-lessons",
+    "description": "Compare decisions and their outcomes across comparable projects to find candidate lessons, the counterexamples, and the limits on applying them elsewhere.",
+    "variable": "project_list",
+    "file": "skills/find-recurring-lessons.md",
+    "source": "plugins/ondatrace-pmo-skills/skills/measure-and-learn/find-recurring-lessons/SKILL.md",
+    "characters": 2786
+  },
+  {
+    "name": "review-the-budget",
+    "description": "From a budget, logged hours, rate assumptions and expenses, calculate actual spend, variance against budget and any unexplained gaps, with every figure traceable.",
+    "variable": "project",
+    "file": "skills/review-the-budget.md",
+    "source": "plugins/ondatrace-pmo-skills/skills/measure-and-learn/review-the-budget/SKILL.md",
+    "characters": 3230
+  },
+  {
+    "name": "run-the-retrospective",
+    "description": "From a project's charter, decision history, delivery evidence and closeout notes, write a retrospective covering what happened, which interventions helped and what to repeat, with lessons specific enough for the next PM to use.",
+    "variable": "project",
+    "file": "skills/run-the-retrospective.md",
+    "source": "plugins/ondatrace-pmo-skills/skills/measure-and-learn/run-the-retrospective/SKILL.md",
+    "characters": 3026
+  },
+  {
+    "name": "ask-justin",
+    "description": "Ask which PMO skill fits the moment you're in. A router over the skills in this repo.",
+    "variable": "situation",
+    "file": "skills/ask-justin.md",
+    "source": "plugins/ondatrace-pmo-skills/skills/start-here/ask-justin/SKILL.md",
+    "characters": 7463
+  }
+]
