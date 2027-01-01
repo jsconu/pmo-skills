@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Compare approved project summaries across weeks in steering agendas and portfolio reports. Check cutoffs and approved alternatives before escalating. Added a [weekly review](workflows/weekly-portfolio-review.md) and four fictional review cases.
+
 ## 0.7.0 (2026-12-15)
 
 - Added `pmo-skills.zip`: one Claude skill that holds all 25 methods. Upload it once, describe your situation in plain words, and Claude picks the right method. It's built from the individual skill folders, so it never drifts from them.

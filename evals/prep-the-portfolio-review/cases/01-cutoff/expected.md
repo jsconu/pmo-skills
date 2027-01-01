@@ -1,0 +1,1 @@
+Both report green. The two-day cushion became a three-day shortfall [P1, P2, C]. Ask steering to decide on a fallback in time for August 5 notice if Platform cannot recover. Leave August 8 approved and the decision open.
