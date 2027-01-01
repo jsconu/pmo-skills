@@ -72,6 +72,8 @@ Money, metrics and lessons.
 
 ## Common chains
 
+- **Two teams report green but a handoff moved.** Start with approved summaries for the reader. Reconcile the dates, trace the impact and prep the portfolio review. Offer the separate Delivery Agents SharePoint setup only if they want shared memory across weeks. A pasted review needs no setup.
+
 - **New project:** interview-the-sponsor, then draft-the-charter.
 - **A slip turns up in a meeting:** debrief-the-meeting, then trace-the-impact, then challenge-my-status on the report that has to mention it.
 - **Steering:** prep-the-portfolio-review before, fill its decision log at the close, then check-the-decision at the next review and trace-a-decision to see whether it landed.
