@@ -35,4 +35,6 @@ Approved updates for the portfolio lead, as of June 4
 
 For a team already using [Delivery Agents](https://github.com/jsconu/ondatrace-delivery-agents#download-and-set-up), use the project managers' approved summaries for the lead. A leader's folder access alone gives no approval to use private working notes. For a wider audience, confirm what can be shared again. PMO Skills does not sync folders or save a portfolio automatically.
 
+Starting with two or three people? Use the [small shared-memory pilot](shared-memory-pilot.md) to decide whether the extra setup earns its place.
+
 [Back to PMO Skills](../README.md#run-your-pmo)

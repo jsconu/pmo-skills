@@ -26,7 +26,7 @@ Pick a question, copy the boxed text into a new chat and compare the result with
 
 **[Two teams report green. Is customer testing still on track?](workflows/weekly-portfolio-review.md)** Compare approved updates across projects, see which deadline is at risk and draft the decision for steering. Start with pasted summaries. No shared folder is required.
 
-**Need to carry decisions from one week to the next?** [Delivery Agents](https://github.com/jsconu/ondatrace-delivery-agents#download-and-set-up) is the optional SharePoint setup for PMO Skills. Each project manager approves the takeaways the lead can use. Bring those summaries into your review. [See the team demo](https://ondatrace.com/try/).
+**Need to carry decisions from one week to the next?** Start with the [small shared-memory pilot](workflows/shared-memory-pilot.md). [Delivery Agents](https://github.com/jsconu/ondatrace-delivery-agents#download-and-set-up) is the optional SharePoint setup for PMO Skills. Each project manager approves the takeaways the lead can use. Bring those summaries into your review. [See the team demo](https://ondatrace.com/try/).
 
 ## Start with the decision you need to make
 
