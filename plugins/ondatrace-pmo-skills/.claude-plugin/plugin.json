@@ -1,7 +1,7 @@
 {
   "name": "ondatrace-pmo-skills",
-  "version": "0.8.0",
-  "description": "25 PMO skills, Ask Justin, Delivery Agents for shared project tracking in SharePoint and Org Agents for a personal workspace and approved team updates. The agents write to folders you choose.",
+  "version": "0.8.1",
+  "description": "25 PMO skills, Ask Justin, Delivery Agents for shared project tracking in SharePoint and Org Agents for a personal morning brief and handoff drafts in chat.",
   "author": {
     "name": "Ondatrace",
     "url": "https://ondatrace.com"
