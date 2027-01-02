@@ -1,14 +1,14 @@
 {
   "name": "ondatrace-pmo-skills",
-  "version": "0.7.0",
-  "description": "26 skills for project managers and PMO leaders. Check a status report before it goes to a sponsor, turn meeting notes into owners and decisions, trace what a slipped date really hits, and roll several projects into one portfolio report.",
+  "version": "0.8.0",
+  "description": "25 PMO skills, Ask Justin, Delivery Agents for shared project tracking in SharePoint and Org Agents for a personal workspace and approved team updates. The agents write to folders you choose.",
   "author": {
     "name": "Ondatrace",
     "url": "https://ondatrace.com"
   },
   "homepage": "https://ondatrace.com/#pmo-skills",
   "repository": "https://github.com/jsconu/pmo-skills",
-  "license": "MIT",
+  "license": "MIT AND AGPL-3.0-only",
   "keywords": [
     "project-management",
     "pmo",
@@ -43,7 +43,9 @@
     "./skills/measure-and-learn/check-the-success-metrics",
     "./skills/measure-and-learn/find-recurring-lessons",
     "./skills/measure-and-learn/review-the-budget",
-    "./skills/measure-and-learn/run-the-retrospective"
+    "./skills/measure-and-learn/run-the-retrospective",
+    "./skills/ondatrace-shared-memory",
+    "./skills/work-hub"
   ],
   "displayName": "Ondatrace PMO Skills",
   "privacyPolicyUrl": "https://ondatrace.com/privacy/#ai-skills"

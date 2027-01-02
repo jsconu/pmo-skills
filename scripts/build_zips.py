@@ -51,6 +51,12 @@ def main() -> None:
         print(f"{everything.relative_to(ROOT)}  ({len(built)} skill ZIPs)")
         write_combined(dist)
         write_one_upload(dist)
+        # Keep the skill-only formats available for hosts without plugin support.
+        root = ROOT / PLUGIN
+        with zipfile.ZipFile(dist / "pmo-skills-with-agents.zip", "w", zipfile.ZIP_DEFLATED) as z:
+            for path in sorted(root.rglob("*")):
+                if path.is_file() and "__pycache__" not in path.parts and path.suffix != ".pyc":
+                    z.write(path, path.relative_to(root))
 
 
 COMBINED_HEADER = """# PMO Skills by Ondatrace: all skills in one file

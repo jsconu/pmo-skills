@@ -48,6 +48,7 @@ plugin = PLUGIN / ".claude-plugin" / "plugin.json"
 data = json.loads(plugin.read_text(encoding="utf-8"))
 data["skills"] = ["./skills/start-here/ask-justin"] + [
     f"./skills/{b}/{md.parent.name}" for b, _, _ in BUCKETS for md in sorted((SKILLS / b).glob("*/SKILL.md"))]
+data["skills"].extend(["./skills/ondatrace-shared-memory", "./skills/work-hub"])
 plugin.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
 
 # README reference section

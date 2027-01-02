@@ -25,6 +25,22 @@ def main() -> int:
     check(len(declared) == len(set(declared)), "Duplicate skill in plugin manifest")
     actual = sorted((ROOT / PLUGIN).glob("skills/*/*/SKILL.md"))
     expected = {str(p.parent.relative_to(ROOT / PLUGIN)).replace("\\", "/") for p in actual}
+    agents = {"skills/ondatrace-shared-memory", "skills/work-hub"}
+    expected.update(agents)
+    with zipfile.ZipFile(DIST / "pmo-skills-with-agents.zip") as z:
+        check(z.testzip() is None, "Plugin ZIP failed integrity check")
+        check(json.loads(z.read(".claude-plugin/plugin.json")) == manifest, "Stale manifest")
+        for folder in expected:
+            check(folder + "/SKILL.md" in z.namelist(), f"Missing plugin skill {folder}")
+        for folder in agents:
+            check(folder + "/LICENSE" in z.namelist(), f"Missing license for {folder}")
+        check("skills/ondatrace-shared-memory/resources/agents/risk.md" in z.namelist(), "Missing risk agent")
+        check("skills/work-hub/scripts/hub.py" in z.namelist(), "Missing workspace CLI")
+        import tempfile
+        import subprocess
+        with tempfile.TemporaryDirectory() as tmp:
+            z.extractall(tmp)
+            subprocess.run([sys.executable, "skills/work-hub/scripts/hub.py", "--help"], cwd=tmp, check=True)
     declared_set = {p.removeprefix("./") for p in declared}
     check(declared_set == expected, f"Manifest mismatch: missing={sorted(expected-declared_set)}, extra={sorted(declared_set-expected)}")
 
@@ -56,7 +72,7 @@ def main() -> int:
                 if f"{name}/SKILL.md" in z.namelist():
                     check(z.read(f"{name}/SKILL.md") == skill.read_bytes(), f"Stale skill contents in {package.name}")
 
-    packages = {p.name for p in DIST.glob("*.zip")} - {"pmo-skills-all.zip", "pmo-skills.zip"}
+    packages = {p.name for p in DIST.glob("*.zip")} - {"pmo-skills-with-agents.zip", "pmo-skills-all.zip", "pmo-skills.zip"}
     expected_packages = {f"{p.parent.name}.zip" for p in actual if p.parent.name != "ask-justin"}
     check(packages == expected_packages, "Individual ZIP files do not match source skill list")
     bundle = DIST / "pmo-skills-all.zip"

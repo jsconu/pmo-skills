@@ -22,7 +22,16 @@ Pick a question, copy the boxed text into a new chat and compare the result with
 
 **Want to save these exercises?** Click **☆ Star** [at the top of the repository](https://github.com/jsconu/pmo-skills) or bookmark this page. For release alerts, choose **Watch > Custom > Releases** on GitHub.
 
-Working across a team? [Ondatrace Delivery Agents](https://github.com/jsconu/ondatrace-delivery-agents) helps colleagues track commitments, decisions and risks across projects.
+## PMO Skills with agents
+
+**[Download the full Claude plugin](https://github.com/jsconu/pmo-skills/releases/latest/download/pmo-skills-with-agents.zip)** or use the Claude Code installation below. The plugin includes the 25 PM methods, Ask Justin and both agent workflows. Upload the intact ZIP as a plugin in a client that supports custom plugins. The individual skill uploads and Markdown edition remain skills only.
+
+| Agent workflow | Try asking | What you need |
+| --- | --- | --- |
+| [Delivery Agents](./plugins/ondatrace-pmo-skills/skills/ondatrace-shared-memory/SKILL.md) | “Help me set up shared project memory for my PMs and review what goes into the portfolio.” | SharePoint and Microsoft 365 access. PMs approve what they share. |
+| [Org Agents](./plugins/ondatrace-pmo-skills/skills/work-hub/SKILL.md) | “Interview me about my responsibilities and build my morning brief.” | Python 3.10+ and a folder you choose. Team sharing is optional. |
+
+These workflows can write files. Review the [Delivery](https://github.com/jsconu/ondatrace-delivery-agents/blob/main/plugin/PRIVACY.md) and [Org](https://github.com/jsconu/ondatrace-work-agents/blob/main/plugin/PRIVACY.md) privacy notes before connecting a team folder.
 
 ## Start with the decision you need to make
 
@@ -255,4 +264,4 @@ Maintained by [Justin Scoville](https://github.com/jsconu). Thank you to everyon
 
 ## License
 
-[MIT](./LICENSE). Maintained and published by [Ondatrace](https://ondatrace.com).
+PM methods and Ask Justin use [MIT](./LICENSE). The bundled agent workflows use [AGPL-3.0-only](./plugins/ondatrace-pmo-skills/SOURCES.md). Maintained and published by [Ondatrace](https://ondatrace.com).
