@@ -17,8 +17,12 @@ The 25 skills are grouped by the moment you need them:
 
 Not sure which one fits? Ask for **ask-justin** and describe where you are in the week.
 
-## How it works
+## Data access and storage
 
-Every skill works only from the material you paste or attach in the conversation. The plugin has no connectors, runs no scripts and sends nothing anywhere. If you state a lasting preference, a skill asks your permission before saving it to your assistant's own memory, and never saves confidential project content. It is free and MIT licensed.
+The PM methods use the evidence you provide. They can ask to save a non-sensitive preference in assistant memory. Ask Justin helps choose a method.
 
-Source, examples and release notes: https://github.com/jsconu/pmo-skills. More at https://ondatrace.com.
+Delivery Agents uses your connected Microsoft 365 access. Claude can read project sources, write project records and reports to SharePoint, and update portfolio files with approved items. The records can contain names, decisions, dates and project risks. Check folder access before starting. SharePoint permissions determine who can read each file, including the leader. Review each proposed item before sharing it with the portfolio.
+
+Org Agents uses Python to write your profile, history, records and brief in a folder you choose. Team sharing is optional. Check the folder permissions and review the proposed summary before sharing it.
+
+The PM methods and Ask Justin use the MIT license. Delivery Agents and Org Agents use AGPL-3.0-only.
